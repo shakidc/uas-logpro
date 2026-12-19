@@ -281,346 +281,207 @@
         // === QUIZ DATA (JSON ARRAY GENERATED FROM MARKDOWN) ===
         const quizData = [
             {
-                q: "Dalam 4 pilar berpikir komputasional, proses fokus pada informasi esensial dan membuang detail acak yang tidak relevan disebut dengan...",
+                q: "Sebuah sistem pengaman boiler mengatur bukaan katup berdasarkan rentang tekanan uap (rendah, sedang, tinggi), tetapi evaluasi tekanan tersebut hanya boleh dijalankan apabila kunci pengaman utama (master interlock) berstatus aktif. Seorang mahasiswa mengusulkan mengganti seluruh logika itu menjadi satu blok Switch-Case tunggal agar mesin lebih cepat melompat ke aksi. Mengapa usulan tersebut keliru secara konseptual?",
                 o: [
-                    { t: "Dekomposisi", c: false }, { t: "Pengenalan Pola", c: false },
-                    { t: "Abstraksi", c: true }, { t: "Algoritma", c: false }, { t: "Translasi Logika", c: false }
+                    { t: "Switch-Case mengeksekusi seluruh cabang secara serentak sehingga katup terbuka dan tertutup bersamaan.", c: false },
+                    { t: "Switch-Case tidak dapat mengembalikan alur eksekusi ke jalur sekuensial utama setelah salah satu kasus selesai dijalankan.", c: false },
+                    { t: "Switch-Case hanya membandingkan kesamaan nilai mutlak sehingga tidak mampu menangani rentang kondisi (<, >) maupun syarat berlapis.", c: true },
+                    { t: "Switch-Case hanya mendukung variabel bertipe teks (String) dan menolak pembacaan sinyal numerik dari sensor tekanan.", c: false },
+                    { t: "Switch-Case selalu lebih lambat daripada If-Else If karena prosesor wajib memeriksa setiap kemungkinan kondisi secara berurutan dari awal hingga akhir.", c: false }
                 ]
             },
             {
-                q: "Karakteristik algoritma \"Finiteness\" mengisyaratkan bahwa sebuah algoritma yang baik haruslah...",
+                q: "Pada sistem klasifikasi kualitas air pendingin mesin (asam, netral, basa), seorang perancang membandingkan struktur If-Else If dengan tiga blok If tunggal terpisah tanpa Else. Perbedaan perilaku alur logika paling mendasar yang terjadi ketika syarat pengujian pertama sudah bernilai True adalah...",
                 o: [
-                    { t: "Memiliki urutan penyelesaian yang jelas tanpa ambiguitas", c: false },
-                    { t: "Mampu berjalan pada komputer berspesifikasi rendah", c: false },
-                    { t: "Bersifat rasional dan hemat sumber daya", c: false },
-                    { t: "Menghasilkan output minimal dalam 1 detik", c: false },
-                    { t: "Berhenti secara mutlak setelah mengeksekusi sejumlah langkah tertentu", c: true }
+                    { t: "Pada If-Else If pengujian langsung berhenti menuju penyatuan jalur utama, sedangkan pada tiga If terpisah syarat lainnya tetap dievaluasi.", c: true },
+                    { t: "Pada If-Else If mesin mengeksekusi cabang True dan False secara bergantian dalam satu siklus.", c: false },
+                    { t: "Pada tiga If terpisah syarat kedua hanya diuji bila syarat pertama bernilai True, sedangkan pada If-Else If seluruh syarat selalu diperiksa.", c: false },
+                    { t: "Pada If-Else If alur program berhenti permanen setelah satu cabang terpenuhi tanpa pernah kembali ke alur sekuensial.", c: false },
+                    { t: "Pada tiga If terpisah mesin langsung memetakan nilai mutlak layaknya tombol lift tanpa mengecek urutan kondisi.", c: false }
                 ]
             },
             {
-                q: "Manakah dari berikut ini yang merepresentasikan tahap \"Deklarasi\" pada siklus variabel?",
+                q: "Sistem pengisian otomatis tangki oli hidrolik dilengkapi sensor batas penuh. Jika insinyur secara keliru memakai struktur perulangan Do-While (post-test) alih-alih While (pre-test) untuk mengendalikan pompa, risiko operasional yang pasti terjadi saat tangki sebenarnya sudah penuh sejak awal sistem dinyalakan adalah...",
                 o: [
-                    { t: "Meminta alokasi memori komputer dan memberikan nama/identitas unik pada variabel", c: true },
-                    { t: "Mengisi nilai pertama kali ke dalam tempat memori yang dialokasikan", c: false },
-                    { t: "Mengubah nilai variabel yang sudah ada dengan nilai baru", c: false },
-                    { t: "Menghapus variabel dari dalam Random Access Memory", c: false },
-                    { t: "Memindahkan data dari RAM menuju prosesor", c: false }
+                    { t: "Sistem langsung mengalami infinite loop karena kondisi batas Do-While tidak bisa diperbarui jika nilai awalnya False.", c: false },
+                    { t: "Pompa tidak menyala sama sekali (0 siklus) karena Do-While menolak eksekusi sebelum sensor mengonfirmasi tangki kosong.", c: false },
+                    { t: "Program otomatis berubah menjadi perulangan For terukur karena lama waktu pengisian tangki belum diketahui.", c: false },
+                    { t: "Pompa tetap dipaksa bekerja minimal satu siklus penuh sebelum sensor dievaluasi sehingga berpotensi memicu luapan oli.", c: true },
+                    { t: "Evaluasi sensor batas penuh dilewati seluruhnya sehingga pompa akan terus menyala tanpa henti meskipun tangki telah melewati ambang kapasitas maksimum.", c: false }
                 ]
             },
             {
-                q: "Anda diminta untuk menyimpan status apakah sebuah mesin saat ini sedang menyala atau mati. Tipe data konseptual paling efisien untuk menampung kondisi ini adalah...",
+                q: "Pada pemrograman mesin CNC 2-sumbu dengan Nested Loop untuk mengebor pola kisi (grid) pada pelat baja, awalnya sumbu X dijadikan Outer Loop dan sumbu Y dijadikan Inner Loop. Jika programmer menukar sumbu Y menjadi Outer Loop dan sumbu X menjadi Inner Loop, perubahan pola gerak mekanis pahat sesuai aturan emas Nested Loop adalah...",
                 o: [
-                    { t: "Float", c: false }, { t: "String", c: false }, { t: "Integer", c: false },
-                    { t: "Boolean", c: true }, { t: "Real", c: false }
+                    { t: "Pahat bergerak menyerong secara diagonal karena Outer Loop dan Inner Loop melangkah serentak tiap siklus.", c: false },
+                    { t: "Pahat menuntaskan seluruh titik pengeboran sepanjang sumbu X pada satu posisi Y tetap sebelum sumbu Y bergeser satu langkah.", c: true },
+                    { t: "Pahat hanya mengebor satu titik pada sumbu X lalu berhenti karena sumbu Y belum menuntaskan putaran penuhnya.", c: false },
+                    { t: "Pahat tetap menuntaskan seluruh titik di sepanjang sumbu Y pada satu posisi X tetap karena aturan CNC mengutamakan gerak vertikal.", c: false },
+                    { t: "Mesin CNC mengalami galat logika sebab aturan emas Nested Loop mewajibkan variabel pencacah sumbu X selalu berada di lapisan luar.", c: false }
                 ]
             },
             {
-                q: "Eksekusi dari operasi matematis 10 % 3 pada logika pemrograman akan menghasilkan nilai...",
+                q: "Ketua tim mekatronika perlu memaparkan arsitektur alur kendali termal kepada manajemen serta tim lintas divisi (Mesin dan Elektro), sekaligus menyediakan panduan rinci bagi programmer untuk segera menuliskannya ke dalam kode. Berdasarkan prinsip dualitas representasi algoritma, pembagian media yang paling efektif beserta alasannya adalah...",
                 o: [
-                    { t: "3.33", c: false }, { t: "3", c: false }, { t: "0", c: false },
-                    { t: "1", c: true }, { t: "30", c: false }
+                    { t: "Pseudocode dipakai untuk manajemen karena simbol bangun datarnya baku internasional, sedangkan Flowchart dipakai programmer agar siap dikompilasi.", c: false },
+                    { t: "Flowchart dipakai untuk kedua pihak karena Pseudocode mengharuskan sintaks bawaan seperti printf() atau cout yang membingungkan divisi non-IT.", c: false },
+                    { t: "Kode sumber Python langsung dipakai untuk semua pihak karena Flowchart dan Pseudocode tidak menyampaikan kesetaraan logika.", c: false },
+                    { t: "Pseudocode khusus memetakan Input-Output pada paradigma IPO, sedangkan Flowchart hanya menggambarkan komputasi matematis.", c: false },
+                    { t: "Flowchart dipakai untuk lintas divisi sebagai pandangan top-down yang visual, sedangkan Pseudocode dipakai programmer sebagai jembatan menuju kode.", c: true }
                 ]
             },
             {
-                q: "Saat memecah sistem mesin mobil menjadi blok silinder, sistem transmisi, dan sistem pengereman untuk dianalisis komputasinya, pilar komputasional yang digunakan adalah...",
+                q: "Dalam sebuah rancangan algoritma pengendali radiator, pembacaan sensor suhu digambarkan memakai simbol persegi panjang dan penetapan nilai Status_Kipas = ON memakai jajar genjang. Sementara itu, versi Pseudocode-nya menulis perintah cout << Status_Kipas; rata kiri tanpa indentasi di dalam blok IF. Analisis kesalahan yang paling akurat terhadap rancangan tersebut adalah...",
                 o: [
-                    { t: "Dekomposisi", c: true }, { t: "Abstraksi", c: false }, { t: "Sequence", c: false },
-                    { t: "Definiteness", c: false }, { t: "Pengenalan Pola", c: false }
+                    { t: "Simbol Process dan Data (I/O) pada Flowchart tertukar, sementara Pseudocode memakai sintaks spesifik bahasa tanpa hierarki indentasi.", c: true },
+                    { t: "Simbol Flowchart sudah tepat karena pembacaan sensor adalah proses internal, sedangkan kekurangannya hanyalah tidak adanya konektor lingkaran.", c: false },
+                    { t: "Penulisan cout dianjurkan dalam Pseudocode agar siap dikompilasi ke C++, namun penetapan status kipas seharusnya memakai belah ketupat.", c: false },
+                    { t: "Pembacaan sensor suhu wajib memakai simbol oval (Terminator) sebagai titik awal data, sedangkan indentasi tidak memengaruhi Pseudocode.", c: false },
+                    { t: "Kesalahan tunggal terletak pada penulisan kata kunci IF dengan huruf kapital di Pseudocode, sedangkan pilihan bangun datar Flowchart bersifat bebas sepenuhnya.", c: false }
                 ]
             },
             {
-                q: "Operator logika yang hanya akan menghasilkan nilai True jika SELURUH kondisi yang dievaluasi bernilai True adalah...",
+                q: "Tim A mengembangkan firmware kendali real-time berkecepatan tinggi dengan bahasa berbasis Compiler (C++), sedangkan Tim B mengembangkan skrip uji cepat dan analisis data dengan bahasa berbasis Interpreter (Python/MATLAB). Perbandingan konsekuensi teknis yang paling tepat antara kedua pendekatan penerjemah tersebut adalah...",
                 o: [
-                    { t: "OR", c: false }, { t: "NOT", c: false }, { t: "AND", c: true },
-                    { t: "NOR", c: false }, { t: "XOR", c: false }
+                    { t: "Tim A dapat menjalankan program hingga baris sebelum kesalahan tanda baca, sedangkan Tim B gagal total dari awal.", c: false },
+                    { t: "Tim B memperoleh eksekusi lebih cepat karena Interpreter langsung memakai biner, sedangkan berkas executable memperlambat Tim A.", c: false },
+                    { t: "Tim A unggul pada kecepatan eksekusi namun satu kesalahan menggagalkan kompilasi utuh, sedangkan Tim B unggul pada kemudahan debugging bertahap.", c: true },
+                    { t: "Tim A tidak memerlukan IDE maupun Debugger, sedangkan Tim B wajib menerjemahkan skrip ke Assembly secara manual terlebih dahulu.", c: false },
+                    { t: "Compiler dan Interpreter sama-sama menerjemahkan kode baris demi baris secara langsung saat dijalankan sehingga performanya murni bergantung pada hardware.", c: false }
                 ]
             },
             {
-                q: "Nilai seperti -0.5 dan 99.99 secara spesifik harus didefinisikan ke dalam variabel bertipe data...",
+                q: "Insinyur X menulis skrip Python dengan variabel a, b, c, menambahkan komentar '# mengisi nilai a', dan memakai indentasi secara acak. Sebaliknya, Insinyur Y memakai penamaan snake_case yang bermakna, merapikan indentasi, serta menulis komentar tentang alasan pemilihan metode Runge-Kutta Orde 4. Evaluasi yang paling tepat menurut filosofi Clean Code dan karakteristik Python adalah...",
                 o: [
-                    { t: "Integer", c: false }, { t: "Float / Real", c: true }, { t: "Boolean", c: false },
-                    { t: "String", c: false }, { t: "Biner", c: false }
+                    { t: "Kode Insinyur X tetap berjalan mulus di Python karena indentasi sekadar estetika visual, meski penamaan variabelnya kurang jelas.", c: false },
+                    { t: "Komentar Insinyur Y memperlambat eksekusi program karena terlalu panjang, sedangkan komentar pendek Insinyur X lebih hemat memori.", c: false },
+                    { t: "Penamaan abjad tunggal Insinyur X lebih sesuai standar industri karena menyerupai rumus matematika murni dan mempercepat eksekusi mesin.", c: false },
+                    { t: "Kode Insinyur X melanggar Clean Code (nama tak bermakna, komentar redundan) sekaligus gagal dijalankan karena indentasi di Python bersifat wajib.", c: true },
+                    { t: "Filosofi Clean Code memprioritaskan kemudahan optimasi oleh mesin terlebih dahulu, sehingga gaya penamaan snake_case maupun komentar tidak memengaruhi kualitas kode.", c: false }
                 ]
             },
             {
-                q: "Pada struktur kontrol Sekuensial murni, apa yang terjadi jika langkah ke-3 membutuhkan output dari langkah ke-4 yang urutannya terbalik?",
+                q: "Saat mentranslasikan algoritma pemanas cairan hingga mencapai target suhu tertentu ke dalam Python dengan pernyataan 'while suhu < 100:', seorang mahasiswa lupa menuliskan baris pembaruan nilai variabel suhu dari sensor di dalam blok indentasi perulangan. Dampak logis yang pasti terjadi ketika program dijalankan adalah...",
                 o: [
-                    { t: "Komputer secara otomatis menukar urutan baris kode", c: false },
-                    { t: "Program melewati langkah ke-3 dan langsung ke langkah ke-4", c: false },
-                    { t: "Mesin menunggu hingga langkah ke-4 selesai dengan sendirinya", c: false },
-                    { t: "Logika runtuh karena ketergantungan sebab-akibat tidak terpenuhi", c: true },
-                    { t: "Program mengulang kembali dari langkah pertama", c: false }
+                    { t: "Interpreter Python otomatis menyegarkan nilai suhu tiap siklus karena variabel tersebut terikat pada syarat evaluasi while.", c: false },
+                    { t: "Kondisi while terus mengevaluasi nilai awal yang statis (selalu True) sehingga memicu pemanasan tanpa henti (infinite loop).", c: true },
+                    { t: "Perulangan berhenti setelah satu siklus karena Python tidak menemukan kata kunci penutup END WHILE di akhir indentasi.", c: false },
+                    { t: "Program langsung melompati blok pemanas dan mengeksekusi baris setelah perulangan karena tidak ada operasi inkrementasi pencacah loop.", c: false },
+                    { t: "Python memunculkan galat tipe data karena nilai variabel suhu hanya diizinkan berubah melalui deklarasi ulang di luar blok perulangan.", c: false }
                 ]
             },
             {
-                q: "Pada konsep If-Else, apabila kondisi pengujian (titik uji) ternyata bernilai False, maka yang akan dieksekusi oleh mesin adalah...",
+                q: "Ketika menerjemahkan Pseudocode monitoring poros CNC menjadi kode Python 'nilai_rpm = get_sensor_data()', mengapa tanda '=' tidak boleh ditafsirkan sebagai persamaan kesetaraan matematika biasa, dan bagaimana kaitannya dengan prinsip 'Logika Bersifat Abadi, Sintaks Bersifat Sementara'?",
                 o: [
-                    { t: "Kembali ke awal program", c: false }, { t: "Blok kode Rencana A (Blok True)", c: false },
-                    { t: "Blok kode Rencana B (Blok False)", c: true }, { t: "Kedua blok dieksekusi secara bersamaan", c: false },
-                    { t: "Mesin mengalami kondisi tak berhingga (infinite loop)", c: false }
+                    { t: "Tanda '=' bersifat dua arah sehingga wadah kiri mengisi fungsi kanan, dan aturan titik dua Python berlaku identik pada C++ maupun Java.", c: false },
+                    { t: "Tanda '=' hanya membandingkan kesamaan nilai mutlak pada percabangan, sehingga menghafal sintaksis lebih utama daripada algoritma.", c: false },
+                    { t: "Tanda '=' mengonversi masukan sensor menjadi tipe Boolean, sedangkan pergantian bahasa menuntut perancangan ulang logika dari nol.", c: false },
+                    { t: "Translasi sebaiknya langsung mengetik kode dari ide fisis tanpa Pseudocode karena sintaks bahasa lebih tahan lama daripada algoritmanya.", c: false },
+                    { t: "Tanda '=' adalah instruksi assignment (nilai kanan masuk ke wadah kiri); memahami logika ini membuat perpindahan bahasa cukup menyesuaikan sintaksnya.", c: true }
                 ]
             },
             {
-                q: "Untuk menyeleksi 1 kasus dari banyaknya kemungkinan yang ada di mana pengujian akan langsung dihentikan begitu ada 1 syarat yang terpenuhi, struktur kontrol yang paling ideal adalah...",
+                q: "Seorang insinyur memigrasikan skrip pemrosesan data sensor regangan (strain gauge) dari MATLAB ke Python. Ia mengubah tanda kurung biasa menjadi kurung siku, tetapi tetap mempertahankan nomor indeks yang sama persis seperti pada skrip MATLAB aslinya. Konsekuensi konseptual yang timbul akibat perbedaan filosofi pengindeksan kedua bahasa tersebut adalah...",
                 o: [
-                    { t: "Sekuensial", c: false }, { t: "If Tunggal berulang", c: false }, { t: "Switch-Case", c: false },
-                    { t: "If - Else If", c: true }, { t: "Nested Do-While", c: false }
+                    { t: "Python otomatis mendeteksi konteks komputasi teknik dan beralih ke one-based indexing agar selaras dengan konvensi aljabar linear.", c: false },
+                    { t: "Data yang diambil bergeser satu posisi mundur ke elemen sebelumnya sehingga elemen pertama pada array dibaca berulang kali.", c: false },
+                    { t: "Pengambilan data di Python bergeser maju satu posisi (melewatkan indeks 0) dan pemanggilan elemen terakhir berisiko melampaui batas array.", c: true },
+                    { t: "Tidak terjadi pergeseran data pada array 1D maupun 2D karena perbedaan MATLAB dan Python hanya pada penggunaan tanda kurungnya.", c: false },
+                    { t: "Skrip tetap mengambil data secara presisi pada array 1D, namun gagal total pada array 2D karena Python tidak mendukung struktur matriks baris dan kolom.", c: false }
                 ]
             },
             {
-                q: "Pada mekanisme percabangan bertingkat (Nested If), sebuah kondisi pada \"lapisan dalam\" dapat dievaluasi HANYA JIKA...",
+                q: "Alih-alih menulis perulangan For Loop untuk mengalikan ribuan data massa dengan percepatan gravitasi, insinyur dapat menulis satu baris 'Gaya = massa_array * 9.81;' di MATLAB atau Python (NumPy). Mengapa paradigma operasi vektorisasi dan pemodelan berbasis matriks ini sangat fundamental dalam rekayasa mesin seperti Statika Truss, Robotik, dan FEM?",
                 o: [
-                    { t: "Kondisi pada lapisan di luarnya bernilai True", c: true },
-                    { t: "Kondisi pada lapisan di luarnya bernilai False", c: false },
-                    { t: "Terdapat variabel bertipe Float", c: false },
-                    { t: "Mesin menggunakan kompilator, bukan interpreter", c: false },
-                    { t: "Kondisi luarnya memiliki blok \"Else\"", c: false }
+                    { t: "Memproses blok data masif secara serentak tanpa loop manual serta memodelkan persamaan linear, rotasi spasial 3D, dan kekakuan struktur.", c: true },
+                    { t: "Menghapus kebutuhan tipe data numerik Float sehingga seluruh gaya dan tegangan cukup disimpan sebagai variabel skalar tunggal.", c: false },
+                    { t: "Menggantikan prinsip hukum fisika seperti kesetimbangan statika dengan tabel statis yang tidak membutuhkan koordinat baris maupun kolom.", c: false },
+                    { t: "Memungkinkan satu matriks menampung campuran bebas antara teks kode material dan fungsi aktuator dalam satu operasi inversi matriks.", c: false },
+                    { t: "Memaksa komputer mendeklarasikan ribuan variabel skalar terpisah secara otomatis di latar belakang agar lebih mudah diperiksa satu per satu oleh programmer.", c: false }
                 ]
             },
             {
-                q: "Kelemahan atau keterbatasan utama dari struktur Switch-Case dibandingkan percabangan If-Else adalah...",
+                q: "Saat mendeklarasikan struktur matriks 2D berukuran beberapa baris dan kolom secara langsung tanpa pustaka tambahan, perbedaan sintaksis yang paling mendasar antara pendekatan Python (Nested List) dan MATLAB adalah...",
                 o: [
-                    { t: "Mengeksekusi seluruh kondisi tanpa bisa dihentikan", c: false },
-                    { t: "Terlalu lambat untuk membaca variabel", c: false },
-                    { t: "Hanya dapat mengevaluasi kesamaan nilai mutlak, bukan rentang batas seperti (<, >)", c: true },
-                    { t: "Tidak dapat dikombinasikan dengan sistem aktuator", c: false },
-                    { t: "Hanya mendukung penggunaan tipe data Boolean", c: false }
+                    { t: "Python memisahkan baris memakai titik koma (;) dalam satu kurung siku, sedangkan MATLAB memakai kurung kurawal bersarang.", c: false },
+                    { t: "MATLAB hanya mendukung vektor 1D secara bawaan sehingga butuh pustaka luar, sedangkan Python memakai tipe matriks matematis bawaan.", c: false },
+                    { t: "Keduanya melarang tanda koma di antara elemen baris dan mewajibkan deklarasi kapasitas ukuran matriks sebelum diisi nilai.", c: false },
+                    { t: "Python memakai kurung siku bersarang (array di dalam array) dipisah koma, sedangkan MATLAB memakai satu kurung siku dengan titik koma pemisah baris.", c: true },
+                    { t: "Pada Python elemen matriks 2D dipanggil cukup dengan satu angka indeks tunggal, sedangkan pada MATLAB pemanggilan elemen hanya memerlukan nomor kolom.", c: false }
                 ]
             },
             {
-                q: "Tahapan di mana sebuah variabel diuji dengan batas yang ditentukan (misalnya Kelembaban < 30%) dinamakan...",
+                q: "Dari satu cetak biru kelas MotorDC, program mencetak dua objek independen yaitu motor_wiper dan motor_penggerak melalui konstruktor __init__. Peran mendasar dari kata kunci 'self' di dalam definisi konstruktor maupun metode kelas pada Python adalah...",
                 o: [
-                    { t: "Deklarasi Titik", c: false }, { t: "Penyatuan Jalur", c: false }, { t: "Inisialisasi Keputusan", c: false },
-                    { t: "Titik Uji", c: true }, { t: "Pemisahan Komparasi", c: false }
+                    { t: "Mengubah atribut kelas menjadi variabel global prosedural agar seluruh objek motor selalu berbagi nilai voltase dan resistansi yang identik.", c: false },
+                    { t: "Menjadi rujukan internal agar tiap objek mengenali atribut miliknya sendiri di memori sehingga data antarobjek tidak tertukar.", c: true },
+                    { t: "Membatasi jumlah instansiasi agar satu kelas cetak biru hanya dapat menghasilkan satu objek fisik tunggal demi menghemat memori.", c: false },
+                    { t: "Menandai metode kelas sebagai fungsi privat yang tidak boleh dipanggil dari luar meskipun proses instansiasi objek telah selesai.", c: false },
+                    { t: "Mengonversi alur pemrograman berorientasi objek kembali ke gaya prosedural setiap kali dua objek berbeda memanggil metode bernama sama.", c: false }
                 ]
             },
             {
-                q: "Simbol ANSI internasional pada Flowchart untuk menggambarkan mesin mengambil sebuah keputusan persimpangan (Kondisi) adalah berbentuk...",
+                q: "Pada proyek mobil listrik kampus, tim kontrol menanamkan algoritma PID di dalam metode akselerasi() milik kelas kendaraan, sementara tim UI cukup memanggil metode tersebut dengan target kecepatan. Jika algoritma internal PID diganti menjadi Machine Learning tanpa mengubah nama dan parameter akselerasi(), dampak langsung dari penerapan pilar Abstraction bagi tim UI adalah...",
                 o: [
-                    { t: "Persegi Panjang", c: false }, { t: "Jajar Genjang", c: false }, { t: "Belah Ketupat", c: true },
-                    { t: "Oval / Terminator", c: false }, { t: "Lingkaran", c: false }
+                    { t: "Tim UI wajib menulis ulang seluruh pemanggilan akselerasi() agar selaras dengan variabel internal algoritma Machine Learning.", c: false },
+                    { t: "Tim UI memperoleh akses penuh untuk memodifikasi konstanta matematis di dalam kelas kendaraan secara langsung tanpa melewati metode.", c: false },
+                    { t: "Seluruh metode kelas kendaraan harus dipecah menjadi fungsi prosedural terpisah agar tim UI dapat memantau kalkulasi internalnya.", c: false },
+                    { t: "Sistem tidak lagi membutuhkan objek maupun konstruktor karena kompleksitas persamaan diferensial telah dihilangkan seluruhnya dari proses komputasi.", c: false },
+                    { t: "Kode tim UI tidak perlu diubah sama sekali karena kerumitan internal tersembunyi di balik antarmuka fungsional yang konsisten.", c: true }
                 ]
             },
             {
-                q: "Dalam struktur percabangan, tahap setelah cabang kode (True maupun False) selesai dieksekusi adalah...",
+                q: "Pada kelas pengontrol TurbinGas, atribut kecepatan putar dijadikan privat (__rpm) dan hanya boleh diubah melalui metode set_rpm() yang memuat pengecekan batas atas serta nilai negatif. Mengapa pendekatan Encapsulation dengan Setter ini lebih tangguh dalam sistem cyber-physical dibandingkan membiarkan atribut bersifat Public?",
                 o: [
-                    { t: "Program berhenti secara permanen", c: false },
-                    { t: "Program kembali mengevaluasi kondisi yang sama", c: false },
-                    { t: "Menjalankan Switch-Case default", c: false },
-                    { t: "Masuk ke perulangan tak berhingga", c: false },
-                    { t: "Penyatuan kembali ke jalur utama (sekuensial)", c: true }
+                    { t: "Atribut Private mengunci variabel menjadi konstanta permanen sehingga tidak dapat diubah lagi oleh metode di dalam kelasnya.", c: false },
+                    { t: "Getter bertugas memvalidasi batas aman operasional sebelum menyimpan data baru, sedangkan Setter hanya mengembalikan data read-only.", c: false },
+                    { t: "Akses langsung dari luar kelas diblokir sehingga setiap pengubahan nilai kritis wajib melewati validasi batas aman (safety interlock) di Setter.", c: true },
+                    { t: "Mengubah atribut menjadi Private membuat program mengabaikan seluruh peringatan jika programmer antarmuka memasukkan angka ekstrem.", c: false },
+                    { t: "Encapsulation menghapus kebutuhan percabangan If-Else di dalam kelas karena proteksi bahasa sudah mengenali batas fisik turbin secara otomatis.", c: false }
                 ]
             },
             {
-                q: "Konsep Don't Repeat Yourself (DRY) pada pemrograman bertujuan untuk...",
+                q: "Bagaimana perbedaan mekanisme perlindungan antara atribut Protected (satu garis bawah '_') dan Private (dua garis bawah '__') di Python, serta apa manfaat utamanya terhadap investigasi kesalahan (debugging) apabila terjadi anomali nilai pada parameter fisis mesin?",
                 o: [
-                    { t: "Memastikan variabel tidak pernah berubah nilai (immutable)", c: false },
-                    { t: "Menghindari penulisan instruksi identik secara sekuensial dengan memanfaatkan perulangan", c: true },
-                    { t: "Mencegah pengguna memasukkan nilai data yang sama dua kali", c: false },
-                    { t: "Menggunakan kompilator yang tidak perlu mengulang proses baca", c: false },
-                    { t: "Menolak kondisi percabangan bersarang yang rumit", c: false }
+                    { t: "Protected adalah konvensi peringatan untuk internal dan turunan, sedangkan Private memicu name-mangling sehingga pelacakan anomali terfokus di Setter.", c: true },
+                    { t: "Protected memicu name-mangling yang memblokir akses kelas anak secara mutlak, sedangkan Private sekadar peringatan visual bagi programmer luar.", c: false },
+                    { t: "Keduanya berperilaku identik di memori Python sehingga jumlah garis bawah hanya mengikuti gaya penulisan camelCase atau snake_case.", c: false },
+                    { t: "Atribut Private otomatis memindahkan parameter fisis ke variabel global terenkripsi agar bisa diperiksa dari sembarang baris di luar kelas.", c: false },
+                    { t: "Penggunaan dua garis bawah melarang kelas itu sendiri membaca atributnya sehingga proses debugging wajib membongkar seluruh kelas turunan.", c: false }
                 ]
             },
             {
-                q: "Anda diminta memprogram pergerakan lengan CNC untuk mengebor 50 lubang pelat baja yang polanya sudah terdefinisi secara statis. Struktur perulangan paling efisien untuk skenario ini adalah...",
+                q: "Pada simulasi sistem propulsi hibrida, kelas MotorListrik dan MesinDiesel mewarisi Superclass PenggerakMula yang memiliki atribut Protected _nama dan _efisiensi. Jika programmer lupa memanggil super().__init__() pada setiap Subclass lalu menyalin ulang seluruh inisialisasi serta logika dasar induk secara manual di tiap kelas anak, kelemahan arsitektural utamanya adalah...",
                 o: [
-                    { t: "Perulangan Terukur (For)", c: true }, { t: "Perulangan Do-While", c: false },
-                    { t: "Perulangan While", c: false }, { t: "Rekursi Percabangan", c: false }, { t: "Sekuensial Bertingkat", c: false }
+                    { t: "Subclass tidak dapat lagi mendefinisikan atribut khusus seperti voltase atau torsi karena ruang memori dikunci Superclass.", c: false },
+                    { t: "Python langsung menolak pewarisan karena Subclass hanya boleh memakai super() apabila tidak memiliki konstruktor __init__ sendiri.", c: false },
+                    { t: "Atribut Protected milik PenggerakMula berubah paksa menjadi Public sehingga kehilangan perlindungan akses di seluruh program utama.", c: false },
+                    { t: "Inisialisasi induk tidak diwariskan otomatis dan duplikasi melanggar prinsip DRY, sehingga koreksi logika dasar harus diubah ulang di tiap Subclass.", c: true },
+                    { t: "Relasi pewarisan berbalik arah secara otomatis sehingga PenggerakMula menjadi kelas anak yang mewarisi seluruh sifat khusus MotorListrik maupun MesinDiesel.", c: false }
                 ]
             },
             {
-                q: "Tiga pilar utama agar logika For Loop tidak menjadi infinite loop adalah harus adanya Inisialisasi, Syarat Berhenti, dan...",
+                q: "Seorang mahasiswa mencoba menerapkan Method Overloading pada kelas PorosTransmisi di Python dengan menulis dua metode bernama sama persis hitung_tegangan() tetapi berbeda jumlah parameternya, seperti kebiasaan di C++/Java. Mengapa cara itu keliru di Python, dan apa perbedaannya dengan Method Overriding?",
                 o: [
-                    { t: "Titik Uji Alternatif", c: false }, { t: "Mutasi Boolean", c: false },
-                    { t: "Pola Langkah (Inkrementasi/Dekrementasi)", c: true }, { t: "Deklarasi Konstanta", c: false },
-                    { t: "Jajar Genjang Input", c: false }
+                    { t: "Di Python kedua metode dijalankan berurutan secara sekuensial, sedangkan Overriding dilakukan dalam satu kelas dengan mengubah argumen.", c: false },
+                    { t: "Di Python metode kedua menimpa yang pertama sehingga Overloading memakai default arguments, sedangkan Overriding menimpa metode induk di Subclass.", c: true },
+                    { t: "Python melarang Overloading maupun Overriding sekaligus sehingga setiap variasi rumus di kelas induk maupun turunan wajib memakai nama berbeda.", c: false },
+                    { t: "Menulis dua metode bernama sama dalam satu kelas di Python menghasilkan Overriding yang sah, sedangkan default arguments khusus untuk super().", c: false },
+                    { t: "Method Overloading hanya berlaku lintas hierarki pewarisan Superclass dan Subclass, sedangkan Method Overriding tidak memerlukan pewarisan sama sekali.", c: false }
                 ]
             },
             {
-                q: "Karakteristik absolut dari perulangan While (Pre-test) jika sejak awal iterasi syarat sudah bernilai False adalah...",
+                q: "Pada sistem Hybrid Powertrain, metode total_daya_sistem() milik objek PanelKontrolDaya cukup mengiterasi koleksi unit penggerak dan memanggil unit.hitung_daya() tanpa rangkaian percabangan if-else untuk memeriksa jenis mesinnya. Jika kelak ditambahkan kelas baru TurbinGas (turunan PenggerakMula yang meng-override hitung_daya()), keunggulan arsitektural dari polimorfisme tersebut adalah...",
                 o: [
-                    { t: "Program akan crash", c: false }, { t: "Mengeksekusi blok kode minimal 1 kali", c: false },
-                    { t: "Beralih secara otomatis menjadi Do-While", c: false },
-                    { t: "Blok perintah di dalamnya tidak akan dieksekusi sama sekali (0 siklus)", c: true },
-                    { t: "Meminta user untuk memperbaiki syarat logika", c: false }
-                ]
-            },
-            {
-                q: "Mengapa sistem pengapian mesin (starter) yang memutar poros engkol sebelum mengevaluasi apakah mesin sudah menyala, lebih cocok direpresentasikan dengan tipe perulangan Do-While?",
-                o: [
-                    { t: "Karena Do-While menguji syarat di awal (Pre-test)", c: false },
-                    { t: "Karena Do-While memaksa pekerjaan dilakukan minimal 1 siklus penuh sebelum pengujian syarat (Post-test)", c: true },
-                    { t: "Karena Do-While tidak memerlukan syarat berhenti", c: false },
-                    { t: "Karena Do-While dapat mengeksekusi tipe data string secara langsung", c: false },
-                    { t: "Karena Do-While dirancang eksklusif untuk mesin pembakaran", c: false }
-                ]
-            },
-            {
-                q: "\"Jarum Menit harus berputar penuh dari 1 hingga 60 barulah Jarum Jam bertambah 1 angka.\" Konsep ini merepresentasikan aturan emas pada...",
-                o: [
-                    { t: "Switch-Case Bersarang", c: false }, { t: "Sequential Increment", c: false },
-                    { t: "Pointer Variabel", c: false }, { t: "Perulangan Bersarang / Nested Loop", c: true },
-                    { t: "Flowchart Bercabang", c: false }
-                ]
-            },
-            {
-                q: "Pada sebuah logika perulangan bersarang (Nested Loop), apa yang terjadi jika perulangan dalam (Inner Loop) tidak memiliki syarat berhenti yang tercapai?",
-                o: [
-                    { t: "Outer Loop akan mengambil alih dan menghentikan program", c: false },
-                    { t: "Mesin langsung lompat ke struktur selanjutnya", c: false },
-                    { t: "Program terjebak dalam infinite loop pada level dalam, dan Outer Loop tidak akan pernah bergeser", c: true },
-                    { t: "Inner Loop mengembalikan nilai Boolean False", c: false },
-                    { t: "IDE secara paksa menutup perulangan tersebut", c: false }
-                ]
-            },
-            {
-                q: "Uncounted Loop digunakan secara spesifik untuk memecahkan permasalahan di mana...",
-                o: [
-                    { t: "Kita sudah tahu persis jumlah iterasi dari perhitungan awal", c: false },
-                    { t: "Kita tidak tahu jumlah iterasinya, namun kita tahu secara logis syarat kapan ia harus berhenti", c: true },
-                    { t: "Sistem memiliki percabangan If-Else yang lebih dari 10 lapis", c: false },
-                    { t: "Tidak terdapat titik evaluasi (Decision)", c: false }, { t: "Parameter data merupakan nilai Float/Real", c: false }
-                ]
-            },
-            {
-                q: "Memutar poros spindel pada mesin Milling CNC sesuai kalkulasi koordinat merupakan bagian dari tahapan ... pada paradigma sistem komputasi.",
-                o: [
-                    { t: "Input", c: false }, { t: "Process", c: true }, { t: "Output", c: false },
-                    { t: "Sequential", c: false }, { t: "Translasi", c: false }
-                ]
-            },
-            {
-                q: "Jika Anda membaca blueprint logika yang memperlihatkan lambang Jajar Genjang, maka operasi tersebut sedang menjalankan perintah berupa...",
-                o: [
-                    { t: "Titik persimpangan percabangan True/False", c: false },
-                    { t: "Penugasan nilai variabel / kalkulasi matematika", c: false },
-                    { t: "Pertukaran informasi (Membaca input data atau Menampilkan output)", c: true },
-                    { t: "Menandakan titik awal Start jalannya komputasi", c: false },
-                    { t: "Koneksi dari halaman flowchart yang terputus", c: false }
-                ]
-            },
-            {
-                q: "Anda menuliskan rumusan `Luas = Panjang * Lebar` di dalam alur logika. Dalam diagram Flowchart internasional, rumus ini mutlak diletakkan di dalam simbol...",
-                o: [
-                    { t: "Oval", c: false }, { t: "Persegi Panjang", c: true }, { t: "Belah Ketupat", c: false },
-                    { t: "Jajar Genjang", c: false }, { t: "Lingkaran", c: false }
-                ]
-            },
-            {
-                q: "Jika ruang pada kertas tidak cukup sehingga Flowchart terpotong pada halaman yang sama, lambang yang digunakan sebagai konektornya adalah...",
-                o: [
-                    { t: "Trapesium", c: false }, { t: "Belah Ketupat", c: false }, { t: "Lingkaran", c: true },
-                    { t: "Kotak berlapis", c: false }, { t: "Titik-titik garis penghubung", c: false }
-                ]
-            },
-            {
-                q: "Pseudocode adalah teks semi-formal untuk mendeskripsikan logika algoritma. Mengapa Pseudocode dirancang agar menghindari sintaks bawaan (Built-in Syntax)?",
-                o: [
-                    { t: "Agar mudah dibaca secara universal dan tidak terikat pada satu bahasa kompilator spesifik tertentu", c: true },
-                    { t: "Karena kompilator tidak mengenali fungsi bawaan", c: false },
-                    { t: "Agar komputer bisa langsung menjalankan pseudocode menjadi program biner", c: false },
-                    { t: "Karena Pseudocode adalah bahasa pemrograman level terendah", c: false },
-                    { t: "Untuk menguji kecepatan eksekusi kode", c: false }
-                ]
-            },
-            {
-                q: "Terdapat tulisan: `IF Suhu_Mesin > 100 THEN`. Kata `IF` dan `THEN` ditulis huruf kapital karena mengikuti aturan Pseudocode yaitu...",
-                o: [
-                    { t: "Memenuhi syarat kompiler bahasa C++", c: false }, { t: "Mengindikasikan penamaan variabel global", c: false },
-                    { t: "Membedakan secara visual instruksi (kata kunci) utama dengan teks biasa/variabel", c: true },
-                    { t: "Mencegah error logika pembagian", c: false }, { t: "Mendeklarasikan konstanta yang nilainya tak berubah", c: false }
-                ]
-            },
-            {
-                q: "Penggunaan indentasi (menjorokkan baris dengan Tab) pada penulisan pseudocode bertujuan untuk...",
-                o: [
-                    { t: "Meningkatkan ukuran file program", c: false },
-                    { t: "Menunjukkan hierarki visual dari sebuah cakupan blok logika, percabangan, atau perulangan", c: true },
-                    { t: "Menghentikan program seketika (breakpoint debugging)", c: false },
-                    { t: "Memberitahu Interpreter untuk membaca baris dari bawah", c: false },
-                    { t: "Menghemat penggunaan variabel di memory", c: false }
-                ]
-            },
-            {
-                q: "Dalam analogi manufaktur (teknik mesin), sinyal error karena material mengalami keretakan diklasifikasikan ke dalam siklus IPO pada tahapan...",
-                o: [
-                    { t: "Inisialisasi", c: false }, { t: "Input", c: false }, { t: "Evaluasi Process", c: false },
-                    { t: "Output", c: true }, { t: "Sensor Terminator", c: false }
-                ]
-            },
-            {
-                q: "Mengapa sebuah bahasa pemrograman dengan syntax seperti \"ADD\", \"MOV\", \"PUSH\" disebut sebagai bahasa Mid-level (Assembly)?",
-                o: [
-                    { t: "Karena instruksinya mendekati operasi register memori mesin, namun masih direpresentasikan dengan mnemonik singkatan agar bisa diingat pemrogram", c: true },
-                    { t: "Karena ia dapat dijalankan tanpa kompilator sama sekali", c: false },
-                    { t: "Karena ia menggunakan gaya penulisan drag-and-drop antarmuka GUI", c: false },
-                    { t: "Karena format tulisannya menggunakan 0 dan 1 murni", c: false },
-                    { t: "Karena ia berjalan di cloud", c: false }
-                ]
-            },
-            {
-                q: "Bahasa pemrograman yang harus menerjemahkan Source Code baris demi baris secara otomatis pada waktu berjalan (seperti di rapat PBB) dilakukan menggunakan program...",
-                o: [
-                    { t: "Kompilator (Compiler)", c: false }, { t: "Flowline Executor", c: false },
-                    { t: "Assembler", c: false }, { t: "Interpretator (Interpreter)", c: true },
-                    { t: "Pseudocode Generator", c: false }
-                ]
-            },
-            {
-                q: "Salah satu keunggulan terbesar menggunakan perangkat perantara tipe Interpreter untuk eksekusi kode adalah...",
-                o: [
-                    { t: "Berkas program yang dihasilkan tidak bisa diakses orang lain (sangat aman)", c: false },
-                    { t: "Sangat cepat karena semua baris dikalkulasi sekaligus", c: false },
-                    { t: "Sangat mudah digunakan untuk pencarian kesalahan (debugging) baris demi baris", c: true },
-                    { t: "Bisa dieksekusi tanpa komputer", c: false },
-                    { t: "Membebaskan seluruh alokasi memori RAM", c: false }
-                ]
-            },
-            {
-                q: "Kebalikannya, apa akibat dari penggunaan jenis Compiler jika Anda melewatkan atau membuat kesalahan titik koma (;) pada satu baris saja?",
-                o: [
-                    { t: "Kompilator akan melewati baris tersebut dan lanjut ke bawah", c: false },
-                    { t: "Program berjalan lancar lalu mati tepat saat mencapai baris itu", c: false },
-                    { t: "Seluruh proses kompilasi gagal dari awal dan program urung menjadi berkas executable", c: true },
-                    { t: "Komputer akan berusaha menebak baris dengan AI", c: false },
-                    { t: "Nilai variabel tersebut diubah secara paksa menjadi True", c: false }
-                ]
-            },
-            {
-                q: "Kepanjangan yang tepat untuk perangkat lunak IDE yang bertindak sebagai \"bengkel\" komprehensif penulisan perangkat lunak adalah...",
-                o: [
-                    { t: "International Development Executor", c: false }, { t: "Integrated Development Environment", c: true },
-                    { t: "Internal Debugging Evaluator", c: false }, { t: "Interpolated Decimal Environment", c: false },
-                    { t: "Intelligent Digital Environment", c: false }
-                ]
-            },
-            {
-                q: "Perangkat keras fisik (hardware seperti prosessor PC atau mikrokontroler) secara harfiah tidak memahami kode `C++` atau `Python`. Level bahasa satu-satunya yang mereka mengerti adalah...",
-                o: [
-                    { t: "Bahasa Assembly", c: false }, { t: "High-Level Language", c: false },
-                    { t: "Machine Code / Biner (1 dan 0)", c: true }, { t: "Pseudocode ANSI", c: false },
-                    { t: "Kode BCD (Binary Coded Decimal)", c: false }
-                ]
-            },
-            {
-                q: "Compiler menghasilkan sebuah file hasil (seperti `.exe`) yang bisa dijalankan berkali-kali tanpa harus dikompilasi ulang. Di analogi bahasa manusia pada materi, hal ini ibarat...",
-                o: [
-                    { t: "Penerjemah PBB di konferensi lisan", c: false },
-                    { t: "Menerjemahkan seluruh buku utuh lalu mencetak hasil terjemahannya untuk dibaca kapan saja", c: true },
-                    { t: "Menggunakan kamus saku untuk menebak kata", c: false },
-                    { t: "Mendengarkan lagu bahasa asing tanpa lirik", c: false },
-                    { t: "Membaca flowchart tanpa implementasi", c: false }
-                ]
-            },
-            {
-                q: "Python dan MATLAB adalah dua contoh platform yang secara bawaan memproses kodenya dengan mekanisme...",
-                o: [
-                    { t: "Mesin ketik manual", c: false }, { t: "Kompilasi 100% (Pure Compiled)", c: false },
-                    { t: "Interpretasi (Interpreter)", c: true }, { t: "Translasi Assembly (Assembler)", c: false },
-                    { t: "Sistem Operasi Lapis Bawah", c: false }
+                    { t: "PanelKontrolDaya tetap harus menambah cabang elif khusus TurbinGas, namun tidak perlu lagi mendaftarkannya ke dalam daftar unit.", c: false },
+                    { t: "Polimorfisme menyamakan rumus fisika di dalam TurbinGas dengan MotorListrik agar hasil dayanya dapat dijumlahkan secara seragam.", c: false },
+                    { t: "Kelas PanelKontrolDaya harus diubah menjadi Subclass dari TurbinGas, MotorListrik, dan MesinDiesel agar boleh memanggil hitung_daya().", c: false },
+                    { t: "Mekanisme ini menggabungkan seluruh unit penggerak menjadi satu kelas monolitik sehingga Encapsulation dan Inheritance tidak diperlukan lagi.", c: false },
+                    { t: "PanelKontrolDaya tidak perlu dimodifikasi karena antarmuka hitung_daya() yang seragam otomatis memicu formulasi spesifik milik TurbinGas.", c: true }
                 ]
             }
         ];
+
 
         
         // State variables
@@ -630,18 +491,18 @@
         let currentUser = null; // { nim, nama, kelas }
         
         let timerInterval = null;
-        const totalDurationInSeconds = 50 * 60; // 50 minutes
+        const totalDurationInSeconds = 60 * 60; // 60 minutes
         let timeRemaining = totalDurationInSeconds;
         let isQuizActive = false;
         
         let inMemoryLeaderboard = []; // Fallback if Firebase not available
 
-        // === PENGATURAN JADWAL KUIS (Ubah di sini) ===
+        // === PENGATURAN JADWAL UAS (Ubah di sini) ===
         const QUIZ_SCHEDULE = {
-            isActive: true,         // Ubah ke false jika ingin menutup paksa kuis di luar jadwal
+            isActive: true,         // Ubah ke false jika ingin menutup paksa uas di luar jadwal
             date: "2026-12-19",     // Format: YYYY-MM-DD
-            startTime: "17:00",     // Format: HH:MM (24-Jam, Waktu WIB)
-            endTime: "19:00"        // Format: HH:MM (24-Jam, Waktu WIB)
+            startTime: "22:00",     // Format: HH:MM (24-Jam, Waktu WIB)
+            endTime: "22:40"        // Format: HH:MM (24-Jam, Waktu WIB)
         };
 
         // DOM Elements
